@@ -1,3 +1,7 @@
+// This is the main application component for the Portfolio Intelligence Dashboard frontend.
+// Can access it by running 'npm run dev' and navigating to http://localhost:5173 in the browser.
+// It uses React for the UI and Tailwind CSS for styling. 
+
 import { useEffect, useState } from "react"
 
 type Benchmark = {
